@@ -17,7 +17,7 @@
 
 | Arquivo | Tamanho | Conteúdo |
 | :--- | :---: | :--- |
-| **[`Naga-Launcher-v1.3.0-GTA-VI.zip`](https://github.com)** | ~549 MB | **Pacote completo** — `NAGA Launcher.exe`, motor `engine\naga.exe`, OptiScaler 10 + `MFGUnlocker`, FSR 4.1.1 HLX, DLSS, XeSS/XeFG, VISE 0.5.2 e Discord RPC |
+| **[`Naga-Launcher-v1.3.0-GTA-VI.zip`](https://github.com/NagasakiXXD/Naga-Launcher/releases/download/1.3.0/Naga-Launcher-v1.3.0-GTA-VI.zip)** | ~549 MB | **Pacote completo** — `NAGA Launcher.exe`, motor `engine\naga.exe`, OptiScaler 10 + `MFGUnlocker`, FSR 4.1.1 HLX, DLSS, XeSS/XeFG, VISE 0.5.2 e Discord RPC |
 
 
 ## ✨ Novidades e Correções da `v1.3.0`
