@@ -1,21 +1,34 @@
-MIT License
+Proprietary License - All Rights Reserved
+SPDX-License-Identifier: LicenseRef-NagaXD-Proprietary-NoCopy
 
-Copyright (c) 2026 NagaXD
+Copyright (c) 2026 NagaXD. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. GRANT OF LICENSE
+Permission is hereby granted, free of charge, to any individual to download and 
+execute the compiled binary or source code of this software (the "Software") 
+solely for personal, non-commercial end-use.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. RESTRICTIONS (NO COPYING OR REDISTRIBUTION)
+Because this Software is already distributed officially and free of charge by 
+the Copyright Holder, you are strictly prohibited from:
+a) Copying, mirroring, re-uploading, hosting, or redistributing the Software 
+   or any part of its source code, assets, or binaries on any website, 
+   repository, launcher, or platform;
+b) Modifying, reverse-engineering, decompiling, or creating derivative works 
+   based on the Software;
+c) Selling, sublicensing, renting, or monetizing the Software in any way.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+3. AI AND AUTOMATED SCRAPING PROHIBITION
+No permission is granted to use this Software, its source code, or its 
+documentation for training, fine-tuning, indexing, or generating outputs 
+via Artificial Intelligence (AI), Machine Learning (ML) models, or automated 
+code-generation tools.
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, 
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE 
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER 
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, 
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE 
 SOFTWARE.
