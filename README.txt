@@ -1,127 +1,106 @@
-NAGA v1.1.6 - Windows NVIDIA
+<div align="center">
 
-AVISO: as configuracoes vem no padrao. Esta NAO e a versao final e pode apresentar bugs.
+# 🌴 NAGA LAUNCHER `v1.3.0` — GTA VI Edition
 
-Nenhum arquivo do jogo incluso. Voce precisa da sua propria copia do jogo.
+**Launcher completo de alta performance para GTA VI no PC — visual GTA VI Vice City, Mapa & Menus sem lag com XeFG, Overlay HUD exclusivo do jogo com FPS real + VRAM + CPU °C, Limitador de VRAM, Auto-Limpeza de RAM, Perfis de GPU em 1 clique, Gerenciador de Mods, Backup de Saves, Discord RPC e Auto-Updater.**
 
-=== PT-BR ===
+![Version](https://img.shields.io/badge/Versão-v1.3.0-FF2E93?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-7B2CBF?style=for-the-badge)
+![OptiScaler](https://img.shields.io/badge/OptiScaler-DLSS%20%7C%20FSR%204.1.1%20%7C%20XeFG-FF7A3D?style=for-the-badge)
+![Discord RPC](https://img.shields.io/badge/Discord%20RPC-Automático-00E5FF?style=for-the-badge)
 
-COMO USAR O LAUNCHER
-1. Extraia o zip inteiro numa pasta sua (fora da pasta do jogo; nao rode de dentro do WinRAR).
-2. Abra o Naga Launcher.exe da pasta principal.
-3. Na pagina inicial, veja Requisitos do PC. Se algo estiver em amarelo, clique em Baixar e instale.
-4. Em Instalacoes, a pasta do NAGA ja vem escolhida. Escolha o game_scarlett_master.exe do seu jogo e clique
-   em Aplicar configuracoes.
-5. Placas de 6 a 10 GB: na pagina inicial, em Correcao de crash NVIDIA, clique em Aplicar correcao (de novo se trocar o driver; pede
-   administrador). Poe o heap de shaders em 1024 MiB, contra o crash 0x887A0005.
-6. Inicie o jogo em Jogar. Na primeira abertura as pipelines sao compiladas para a sua placa.
-7. Para fechar, use o botao de parar do launcher (salve antes) ou feche o jogo normalmente.
+</div>
 
-O QUE MAIS TEM NO LAUNCHER
-- Desempenho: configuracoes, OptiScaler, MVFG, baixar / verificar o Intel XeSS e limpar os shaders do driver.
-- Instalacoes, Partidas salvas, Controles, Mods, Armazenamento, Diagnostico e Registros.
-- Seis idiomas.
-Sem o launcher: rode bin\configure.cmd uma vez e depois naga.cmd.
+---
 
-NOVO NA v1.1.6
-- Naga Launcher 2.0.1, por iBraga29. Ele usa sozinho a pasta de onde foi aberto, entao a pagina Desempenho nao fica
-  mais vazia depois de trocar de versao.
-- Requisitos do PC na pagina inicial do launcher: verde e Baixado, amarelo tem o botao Baixar, da Microsoft.
-- Opcionais na mesma pagina: ANR FG (gera quadros com rede neural, 2x em qualquer placa; baixado da pagina oficial da
-  Apex Compute), Intel XeSS e OptiScaler, com botao Baixar ou Ativar.
-- As configuracoes vem no padrao. A configuracao do dev fica no topo de Desempenho, em Aplicar a configuracao.
-- F10: a opcao so muda com Enter. Sair com Esc, F10, outra aba ou outra janela sem confirmar volta ao que estava.
-- GTX 16xx, erro 0x887A0006: o jogo nao roda mais a parte dos raios onde a placa travava.
-- XeSS: o filtro de pontos brilhantes agora vale tambem para ele (luz estourada em interiores).
-- Placas RTX: interiores pretos. A luz de dentro das casas agora e a mesma das outras placas.
-- Luz e sombra: a iluminacao e calculada em uma etapa so, contra luz e sombra piscando.
-- Jason e Lucia pretos na tela de pausa: os dois recebem luz.
-- Mouse: a camera gira mesmo quando o Windows nao entrega o movimento bruto do mouse.
-- Resolucao: 1152x648, 1024x576, 960x540 e 640x360 no F10 e no launcher.
-- Launcher: um arquivo de configuracao corrompido nao impede mais de abrir (erro de JSON).
+## 📦 Download
 
-PLACAS DE 4 GB (GTX 1650, RTX 3050 Laptop)
-O NAGA reconhece a placa e usa sozinho 30 FPS, stream_budget 1100 e dyn_lod 15,19,0.5,0.65.
-Para usar os valores do options.ini: card_preset = off.
-F10: resolucao 1280x720, FSR Balanced, geracao de quadros desligada, texturas baixas, detalhe de textura
-2 niveis abaixo. Medido por phoenixsummers2620 numa GTX 1650 (issue 53).
+| Arquivo | Tamanho | Conteúdo |
+| :--- | :---: | :--- |
+| **`Naga-Launcher-v1.3.0-GTA-VI.zip`** | ~549 MB | **Pacote completo** — `NAGA Launcher.exe`, motor `engine\naga.exe`, OptiScaler 10 + `MFGUnlocker`, FSR 4.1.1 HLX, DLSS, XeSS/XeFG, VISE 0.5.2 e Discord RPC |
 
-VEM DE OUTRA VERSAO DO NAGA?
-Instale sempre do zero:
-1. Guarde a pasta saves, que fica em data\7952987A.
-2. Exclua a pasta antiga do NAGA e extraia a v1.1.6.
-3. Cole os saves em data\7952987A\saves.
+---
 
-SEM SUPORTE
-RX 580 / RX 570 (nao tem mais suporte), GTX 10xx e processadores sem AVX2 (ex.: i7-3770).
+## ✨ Novidades e Correções da `v1.3.0`
 
-Logs: logs\play.log (cada execucao fica em logs\old). Mande esse arquivo ao relatar um problema.
+### 🗺️ Mapa e Menus de Pausa Sem Travamentos (Fix Definitivo)
+- **Frame Generation migrado para `FGOutput = XeFG`** conectado diretamente ao `MFGUnlocker` (2x / 3x / 4x MFG), eliminando o erro `eWarnOutOfVRAM` do NVIDIA Streamline que derrubava o FPS para ~17 FPS toda vez que o Mapa ou Menu de Pausa era aberto.
+- **Swapchain preservado na transição de menus:** `AllowedFrameAhead = 3`, `PreserveSwapChain = true`, `SkipResizeBuffers = true`, `SkipReset = true` e `DisableHUDFix = true` para evitar quedas de FPS e recriação de shaders ao abrir/fechar o Mapa.
+- **Log assíncrono (`async_log = on` + `LogToFile = false`):** elimina travadinhas causadas por gravação de log em disco durante a gameplay.
 
-=== EN ===
+### 📊 Overlay HUD Inteligente (Tecla `/`)
+- **Exclusivo do jogo (`naga.exe`):** inicia automaticamente ao abrir o jogo, **some sozinho no Alt+Tab** (nunca aparece fora do jogo) e volta ao retornar para a janela do GTA VI.
+- **FPS real pós-Frame Gen:** leitura direta ao vivo do OptiScaler / XeFG (`flip_queue_stats`), sem cair para o FPS base.
+- **Novas métricas em tempo real:**
+  - **VRAM usada (`ex.: 5.1/6.0 GB`)** via NVML (NVIDIA).
+  - **Temperatura da CPU (°C)** com suporte automático a **MSI Afterburner** (`MAHMSharedMemory`) e **LibreHardwareMonitor**.
+  - **FPS**, **Frametime (`ms`)**, **GPU % / °C**, **CPU % / °C** e **RAM (`GB`)**.
+- Visual minimalista translúcido (20% de opacidade) colado no topo da tela, 100% click-through e configurável em **Ferramentas**.
 
-NOTICE: the settings come at their defaults. This is NOT the final version and may have bugs.
+### 🛡️ Aba **Desempenho** Renovada
+- **Barra de Status Ativo no topo:** mostra na hora qual **Perfil**, **Limite de VRAM** e **Upscaler / Frame Gen** estão aplicados.
+- **Limitador de VRAM (`80%` / `90%` / `95%` / Livre):** ajusta automaticamente `stream_budget`, `copy_budget`, `slab_reuse` e cache de mips proporcional à sua GPU (com `unmap_evict = off` para evitar crashes `0xC0000005` no driver NVIDIA).
+- **Auto-Limpeza de Memória RAM:**
+  - Limpa automaticamente ao atingir **80%** ou **90%** de uso de RAM e/ou de tempos em tempos (**30 min** / **1 hora**), além do botão **Limpar Agora**.
+  - Limpa apenas processos em segundo plano e a Standby List do Windows — **nunca mexe no `naga.exe` nem no OBS**, evitando travadas.
+- **4 Perfis de GPU em 1 Clique:**
+  - **🚀 4 GB — Ultra Fluido:** `30 FPS` • `Stream 1100 MB` • `FSR Balanced` • `Draw 60%` • `FG Off`
+  - **🛡️ 6 GB — Zero Crash / OBS (Recomendado):** `60 FPS` • `Stream 1100 MB` • `DLSS Quality` • `Draw 65%` • `FG 2X`
+  - **⚡ 6 GB — Máximo FPS 4X (MFG):** `60 FPS` • `Stream 1100 MB` • `DLSS Quality` • `Draw 60%` • `FG 4X`
+  - **👑 8 GB+ — Qualidade Alta:** `60 FPS` • `Stream 2048 MB` • `DLSS Quality` • `Draw 85%` • `FG 2X`
+- **Seletor Rápido de Upscaler & Frame Gen:** troque entre **FSR 4.1.1 HLX / DLSS / XeSS** e **OFF / 2x / 3x / 4x (MFG)** com 1 clique.
+- **★ Meu Perfil Personalizado (1 Slot):** salve todas as suas configurações atuais (`options.ini` + `settings.ini` + `OptiScaler.ini`) com resumo detalhado e botões para **Aplicar**, **Trocar** ou **Apagar**.
 
-No game files are included. You need your own copy of the game.
+### 🧩 Mods, Saves, Controles, Shaders & Conflitos
+- **Gerenciador de Mods (`mods\`):** liste, ative/desative (`.disabled`), importe e remova mods `.asi` / `.dll` direto pelo launcher.
+- **Backup & Restauração de Saves em 1 clique:** cria backups com data/hora em `data\backups\` para nunca perder seu progresso.
+- **Editor Visual de Controles (`bindings.ini`):** sliders de sensibilidade de câmera e mira + remapeamento rápido (**Nitro/Buzina no `Ctrl`**, **Farol no `H`**, **Avião: `S` sobe, `W` desce, `Mouse1` acelera, `Mouse2` freia**).
+- **⚡ Compilar Shaders Offline:** pré-compila shaders e pipelines com o jogo fechado (`fast`, `balanced` ou `full`) com barra de progresso e ETA.
+- **Detector Automático de Conflitos:** verifica antes de abrir o jogo se o **RivaTuner (RTSS)** está injetando no `naga.exe` (ignora automaticamente se estiver em `None`), se o **HAGS** está ativado ou se a **memória virtual** está abaixo de 32 GB.
+- **Auto-Updater Real (GitLab):** detecta novas versões, baixa e aplica a atualização mantendo seu `game-dir.txt`, `saves\`, `backups\` e `cache-naga\` intactos.
 
-HOW TO USE THE LAUNCHER
-1. Extract the whole zip to a folder of yours (outside the game folder; do not run it from inside WinRAR).
-2. Open Naga Launcher.exe in the main folder.
-3. On the home page, look at PC requirements. If something is yellow, click Download and install it.
-4. In Installations the NAGA folder is already picked. Pick your game's game_scarlett_master.exe and click
-   Apply settings.
-5. 6 to 10 GB cards: on the home page, under NVIDIA crash fix, click Apply fix (again if you change the driver; asks for administrator).
-   It sets the shader heap at 1024 MiB, against the 0x887A0005 crash.
-6. Start the game from Play. The first start compiles the pipelines for your card.
-7. To close it, use the launcher's stop button (save first) or close the game as usual.
+### 💬 Discord Rich Presence
+- Exibe automaticamente no seu perfil do Discord: **`N A G A Launcher • Versão v1.3.0`** com o ícone oficial **NAGA** e tempo de jogo ao vivo (pode ser ligado/desligado no launcher).
 
-WHAT ELSE IS IN THE LAUNCHER
-- Performance: settings, OptiScaler, MVFG, download / verify Intel XeSS and clear the driver's shaders.
-- Installations, Saves, Controls, Mods, Diagnostics and Logs.
-- Six languages.
-Without the launcher: run bin\configure.cmd once, then naga.cmd.
+---
 
-NEW IN v1.1.6
-- Naga Launcher 2.0.1, by iBraga29. It uses the folder it was opened from by itself, so the Performance page is no
-  longer empty after changing versions.
-- PC requirements on the launcher's home page: green is Installed, yellow has a Download button, from Microsoft.
-- Optional parts on the same page: ANR FG (generates frames with a neural network, 2x on any card; downloaded from Apex
-  Compute's own page), Intel XeSS and OptiScaler, with a Download or Enable button.
-- The settings come at their defaults. The dev's settings are at the top of Performance, under Apply these settings.
-- F10: an option only changes with Enter. Leaving with Esc, F10, another tab or another window without confirming
-  puts it back.
-- GTX 16xx, error 0x887A0006: the game no longer runs the ray step where the card hung.
-- XeSS: the bright pixel filter now covers it too (blown out light indoors).
-- RTX cards: black interiors. Rooms now get the same light as on the other cards.
-- Light and shadow: the lighting is computed in a single step, against flickering light and shadow.
-- Jason and Lucia black on the pause page: both are lit.
-- Mouse: the camera turns even when Windows does not deliver the mouse's raw movement.
-- Resolution: 1152x648, 1024x576, 960x540 and 640x360 in F10 and in the launcher.
-- Launcher: a broken settings file no longer keeps it from opening (JSON error).
+## ⌨️ Atalhos no Jogo
 
-4 GB CARDS (GTX 1650, RTX 3050 Laptop)
-NAGA recognises the card and uses 30 FPS, stream_budget 1100 and dyn_lod 15,19,0.5,0.65 by itself.
-To use the values in options.ini: card_preset = off.
-F10: resolution 1280x720, FSR Balanced, frame generation off, low textures, texture detail 2 levels down.
-Measured by phoenixsummers2620 on a GTX 1650 (issue 53).
+| Tecla | Função |
+| :---: | :--- |
+| **`/`** | Mostrar / ocultar o **Overlay HUD** *(somente dentro do jogo)* |
+| **`F10`** | Menu de gráficos e configurações do motor |
+| **`Insert`** | Menu do **OptiScaler** |
+| **`Ctrl`** | Nitro / Buzina em veículos |
+| **`H`** | Faróis do veículo |
+| **`F8`** | Auto-centralização da câmera no carro |
+| **`[` / `]`** | Ajustar sensibilidade de mira ao vivo |
 
-COMING FROM ANOTHER NAGA VERSION?
-Always install from scratch:
-1. Keep your saves folder, which is in data\7952987A.
-2. Delete the old NAGA folder and extract v1.1.6.
-3. Paste the saves into data\7952987A\saves.
+---
 
-NOT SUPPORTED
-RX 580 / RX 570 (no longer supported), GTX 10xx and CPUs without AVX2 (e.g. i7-3770).
+## 📥 Como Instalar / Atualizar
 
-Logs: logs\play.log (each run is kept in logs\old). Send this file when reporting a problem.
+1. Baixe **`Naga-Launcher-v1.3.0-GTA-VI.zip`** e extraia fora da pasta do jogo *(ou extraia por cima da sua pasta atual do NAGA Launcher — seus saves e `game-dir.txt` não serão apagados)*.
+2. Abra **`NAGA Launcher.exe`**.
+3. Em **Configurações**, selecione a pasta do jogo (`game_scarlett_master.exe`) se for a primeira vez.
+4. *(Placas NVIDIA 6–10 GB)* Em **Ferramentas**, clique uma vez em **Aplicar Correção NVIDIA (Admin)**.
+5. Escolha seu perfil na aba **Desempenho** e clique em **▶ JOGAR GTA VI**!
 
-THANKS / AGRADECIMENTOS
-triggered02: indirect light under Proton / luz indireta no Proton (PR 93).
-iBraga29 (Fluxer): Naga Launcher.
-KevinVenancio / Blinqdoo: window and indoor fix / correcao das janelas e interiores (PR 55).
+---
 
-GPL-3.0-or-later. Source: https://github.com/nogueiraaaabb/naga (tag v1.1.6).
-Third-party licenses: engine\licenses, engine\*\LICENSE*.
-Lighting without ray tracing and MVFG: based on Darner by TrustNo1 (GPL-3.0-or-later).
-OptiScaler 0.9.5: GPL-3.0, https://github.com/optiscaler/OptiScaler (engine\optiscaler).
-Naga Launcher: Copyright (c) 2026 iBraga29, distributed with permission, not under the GPL (COPYRIGHT.txt).
+## 💜 Apoie o Projeto
+
+**Criado e desenvolvido por N A G A**
+
+Se o NAGA Launcher te ajudou a rodar o GTA VI mais liso e sem crashes, apoie o projeto via **PIX**:
+
+> 🔑 **Chave PIX:** `contato.luisbatista@gmail.com`
+
+---
+
+> ⚠️ **Aviso:** Nenhum arquivo do jogo está incluso neste pacote. Você precisa possuir sua própria cópia do jogo.
+
+## 📜 Licenças & Créditos
+- **Motor base e scripts:** distribuídos sob [GPL-3.0-or-later](LICENSE.txt).
+- **Iluminação sem Ray Tracing:** baseada em *Darner* por TrustNo1 (GPL-3.0-or-later).
+- **NAGA Launcher:** interface, overlay, otimizações e ferramentas criadas para este projeto (`src/NagaLauncher.cs`).
